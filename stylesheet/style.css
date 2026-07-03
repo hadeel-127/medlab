@@ -1,0 +1,410 @@
+:root {
+    --primary-blue: #3e92ab;  
+    --dark-blue: #206074;        
+    --light-blue: #d8e5e9;      
+    --cyan-blue: #3e92ab;        
+}
+body {
+    animation: pageFadeIn 0.4s ease-in-out forwards !important;
+    font-family: 'Cairo', sans-serif;
+    background-color: #b8d7e0;
+    color: #06303c;
+}
+@keyframes pageFadeIn {
+    0% {
+        opacity: 0;    
+        transform: translateY(5px); 
+    }
+    100% {
+        opacity: 1;   
+        transform: translateY(0);
+    }
+}
+.text-dark-blue {
+    color: var(--dark-blue);
+}
+.navbar {
+    background: linear-gradient(135deg, var(--dark-blue), var(--primary-blue));
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+.navbar-brand {
+    font-size: 1.4rem;
+}
+.nav-link {
+    transition: color 0.3s ease;
+}
+.nav-link:hover {
+    color: var(--cyan-blue) !important;
+}
+.btn-nav-booking {
+    background-color: var(--cyan-blue);
+    color: #fff !important;
+    font-weight: bold;
+    border-radius: 20px;
+    padding: 8px 20px;
+    transition: all 0.3s ease;
+    text-decoration: none;
+}
+.btn-nav-booking:hover {
+    background-color: #bad3db;
+    color: var(--dark-blue) !important;
+    transform: scale(1.05);
+}
+.hero-section {
+    background: linear-gradient(135deg, rgb(32, 96, 116), rgba(62, 146, 171)), 
+                url('https://unsplash.com') no-repeat center center/cover;
+    min-height: 75vh;
+    padding: 60px 0;
+}
+.btn-light-custom {
+    background-color: #e8edef;
+    color: var(--dark-blue);
+    font-weight: bold;
+    border-radius: 25px;
+    transition: all 0.4s ease;
+}
+.btn-light-custom:hover {
+    background-color: var(--cyan-blue);
+    color: #fff;
+    transform: translateY(-3px);
+}
+.btn-outline-light-custom {
+    border: 2px solid #fff;
+    color: #fff;
+    font-weight: bold;
+    border-radius: 25px;
+    transition: all 0.4s ease;
+    text-decoration: none;
+}
+.btn-outline-light-custom:hover {
+    background-color: #fff;
+    color: var(--primary-blue);
+    transform: translateY(-3px);
+}
+.feature-card {
+    transition: all 0.3s ease;
+}
+.feature-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 20px rgba(35, 117, 137, 0.15) !important;
+    background-color: var(--light-blue);
+}
+.feature-icon i {
+    font-size: 2.5rem;
+    color: var(--primary-blue);
+}
+.footer-section {
+    background-color: #206074;
+}
+.heartbeat-icon {
+    display: inline-block;
+    color: #ff3366;
+    animation: pulse 1.2s infinite;
+}
+.big-heartbeat-container {
+    display: inline-block;
+    padding: 30px;
+    border-radius: 50%;
+    background-color: rgba(255, 255, 255, 0.1);
+}
+.big-heartbeat {
+    font-size: 6rem;
+    color: #ff4d79;
+    display: inline-block;
+    animation: pulse 1.5s infinite;
+}
+@keyframes pulse {
+    0% { transform: scale(1); }
+    20% { transform: scale(1.15); }
+    40% { transform: scale(1); }
+    60% { transform: scale(1.1); }
+    80% { transform: scale(1); }
+    100% { transform: scale(1); }
+}
+.bg-light-gray-bg {
+    background-color: #edf4f6;
+}
+.bg-dark-blue {
+    background: linear-gradient(135deg, #498193, var(--dark-blue)) !important;
+}
+.dot-indicator {
+    display: inline-block;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    margin-left: 5px;
+}
+.bg-purple { background-color: #6f42c1; }
+.bg-orange { background-color: #fd7e14; }
+.text-primary-indicator { 
+    color: #0d6efd; 
+    font-size: 0.85rem; 
+}
+.text-purple-indicator { 
+    color: #6f42c1; 
+    font-size: 0.85rem; 
+}
+.text-orange-indicator {
+   color: #fd7e14;
+   font-size: 0.85rem; 
+}
+.text-danger-indicator{
+    color: red;
+}
+.search-container {
+    box-shadow: 0 2px 5px rgba(0,0,0,0.02);
+    border-radius: 8px;
+    overflow: hidden;
+}
+.search-container input {
+    border: 1px solid #dee2e6;
+}
+.search-container input:focus {
+    box-shadow: none;
+    border-color: #3bddf6;
+}
+.btn-filter {
+    background-color: #fff;
+    color: #0d4b5e;
+    border: 1px solid #e2e8f0;
+    padding: 6px 18px;
+    border-radius: 20px;
+    font-size: 0.9rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+.btn-filter:hover {
+    background-color: #f8fafc;
+    border-color: #cbd5e1;
+}
+.table-header-teal, 
+.table-header-teal th {
+    background-color: #33768b !important;
+    color: #ffffff !important;
+}
+.text-dark-slate {
+    color: #2b3a4a;
+}
+.badge-code {
+    background-color: #eaeff3;
+    color: #4a5568;
+    padding: 4px 12px;
+    border-radius: 5px;
+    font-size: 0.85rem;
+    font-family: 'Segoe UI', sans-serif;
+}
+.custom-flat-table {
+    width: 100%;
+    border-collapse: separate; 
+    border-spacing: 0 4px;    
+}
+.custom-flat-table tbody tr {
+    background-color: #ffffff !important;
+    transition: all 0.25s ease-in-out !important; 
+    cursor: pointer;
+}
+.custom-flat-table tbody tr:hover {
+    background-color: #f0f7ff !important; 
+    transform: translateY(-10px) scale(1.01); 
+    box-shadow: 0 6px 12px rgba(26, 98, 138, 0.15) !important;
+}
+#all:checked ~ .row .btn-all,
+#chemistry:checked ~ .row .btn-chem,
+#cbc:checked ~ .row .btn-blood,
+#hormones:checked ~ .row .btn-horm,
+#viruses:checked ~ .row .btn-vir,
+#urine:checked ~ .row .btn-uri {
+    background-color: #33768b !important;
+    color: #fff !important;
+    border-color: #72c6df !important;
+    box-shadow: 0 0 12px #45f3ff;}
+#chemistry:checked ~ .card .row-item:not(.item-chemistry),
+#cbc:checked ~ .card .row-item:not(.item-cbc),
+#hormones:checked ~ .card .row-item:not(.item-hormones),
+#viruses:checked ~ .card .row-item:not(.item-viruses),
+#urine:checked ~ .card .row-item:not(.item-urine) {
+    display: none !important;
+}
+
+.btn-booking-action {
+    background: linear-gradient(135deg, var(--primary-blue), var(--dark-blue));
+    border: none;
+    font-size: 1.1rem;
+    transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275); 
+    display: inline-block;
+    text-decoration: none;
+}
+.btn-booking-action:hover {
+    transform: scale(1.06); 
+    box-shadow: 0 10px 20px rgba(223, 21, 21, 0.3) !important;
+    background: linear-gradient(135deg, var(--dark-blue), #730707);
+}
+.bg-light-gray-bg {
+    background-color: #b8d7e0 !important;
+}
+.contact-top-card {
+    background-color: #f0f5f7 !important;
+    transition: all 0.3s ease-in-out !important;
+    border-radius: 12px !important;
+    border: 1px solid #71a3b7 !important;
+    box-shadow: #33768b;
+}
+.contact-top-card:hover {
+    transform: translateY(-5px) !important;
+    box-shadow: 0 10px 20px rgba(26, 98, 138, 0.08) !important;
+}
+.contact-icon-wrapper {
+    display: inline-block !important;
+    padding: 12px !important;
+    border-radius: 50% !important;
+    background-color: #f8fafc !important;
+}
+.small-text-x {
+    font-size: 0.75rem !important;
+    margin-top: 3px !important;
+}
+.map-card {
+    border-radius: 12px !important;
+    border: 1px solid #edf2f7 !important;
+    background-color: #ffffff !important;
+}
+.booking-form-card {
+    background-color: #f0f5f7 !important;
+    border-radius: 12px !important;
+    border: 1px solid #f0f5f7 !important;
+}
+.custom-input {
+    border: 1px solid #dee2e6 !important;
+    border-radius: 8px !important;
+    background-color: #e3edef !important;
+    color: #333333 !important;
+    transition: all 0.2s ease-in-out !important;
+}
+.custom-input:focus {
+    border-color: #1a628a !important; 
+    box-shadow: 0 0 0 4px rgba(26, 98, 138, 0.15) !important; 
+    outline: none !important;
+    background-color: #ffffff !important;
+}
+.btn-send-booking {
+    background-color: #1a628a !important; 
+    color: #ffffff !important;
+    border: none !important;
+    border-radius: 6px !important;
+    font-size: 1rem !important;
+    padding: 10px 35px !important;
+    transition: all 0.25s cubic-bezier(0.175, 0.885, 0.32, 1.275) !important;
+    cursor: pointer !important;
+}
+.btn-send-booking:hover {
+    background-color: #1a628a !important; 
+    transform: scale(1.05) !important;
+    box-shadow: 0 5px 15px rgba(9, 157, 237, 0.3) !important;
+}
+.bg-about-gradient {
+    background: linear-gradient(180deg, #bcd6de 0%, #f4f7f9 100%) !important;
+}
+.about-icon-box {
+    background-color: #ffffff;
+    padding: 40px;
+    border-radius: 20px;
+    display: inline-block;
+    transition: transform 0.3s ease;
+    border: 1px solid #edf2f7;
+}
+.about-icon-box:hover {
+    transform: scale(1.05) rotate(2deg);
+}
+.bg-soft-blue {
+    background-color: #e6f0ff !important;
+}
+.btn-about-cta {
+    background-color: #1a628a !important;
+    border: none !important;
+    transition: all 0.25s ease-in-out !important;
+}
+.btn-about-cta:hover {
+    background-color: #11425e !important;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(26, 98, 138, 0.2) !important;
+}
+.microscope-animation-container {
+    position: relative;
+    display: inline-block;
+    padding-bottom: 20px;
+}
+.moving-microscope {
+    animation: microscopeFloat 4s ease-in-out infinite;
+}
+.microscope-shadow {
+    width: 100px;
+    height: 10px;
+    background: rgba(26, 98, 138, 0.15);
+    border-radius: 50%;
+    margin: 10px auto 0 auto;
+    animation: shadowScale 4s ease-in-out infinite;
+}
+@keyframes microscopeFloat {
+    0% {
+        transform: translate(0, 0) rotate(0deg);
+    }
+    25% {
+        transform: translate(20px, -10px) rotate(2deg);
+    }
+    50% {
+        transform: translate(0, -20px) rotate(0deg);
+    }
+    75% {
+        transform: translate(-20px, -10px) rotate(-2deg);
+    }
+    100% {
+        transform: translate(0, 0) rotate(0deg);
+    }
+}
+@keyframes shadowScale {
+    0%, 100% {
+        transform: scale(1) translate(0, 0);
+        opacity: 1;
+    }
+    25% {
+        transform: scale(0.9) translate(20px, 0);
+        opacity: 0.8;
+    }
+    50% {
+        transform: scale(0.7) translate(0, 0);
+        opacity: 0.5;
+    }
+    75% {
+        transform: scale(0.9) translate(-15px, 0);
+        opacity: 0.8;
+    }
+}
+.section-fade-up {
+    animation: fadeUpEntrance 1.2s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+.section-slide-in {
+    animation: slideInEntrance 1.4s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes fadeUpEntrance {
+    0% {
+        opacity: 0;
+        transform: translateY(60px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes slideInEntrance {
+    0% {
+        opacity: 0;
+        transform: translateX(100px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
